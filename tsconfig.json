@@ -1,0 +1,17 @@
+   {
+     "compilerOptions": {
+       "target": "ES6",
+       "module": "ESNext",
+       "strict": true,
+       "ignoreDeprecations": "6.0",
+       "moduleResolution": "node",
+       "esModuleInterop": true,
+       "skipLibCheck": true,
+       "outDir": "./out",
+       "experimentalDecorators": true,
+       "sourceMap": true,
+       "types": ["vscode"]
+     },
+     "include": ["**/*.ts"],
+     "exclude": ["node_modules"]
+   }
