@@ -1,10 +1,1 @@
-{
-  "ai-assistant": {
-    "modelEndpoint": "https://visor-bling-plastic.ngrok-free.dev/v1",
-    "apiKey": "3E6Ppk3yn2dhpSRb1FZBDMCxSXB_3WrcFJaGFRY6wXHzP6r2X",
-    "maxContextTokens": 2000000,
-    "maxResponseTokens": 1000000,
-    "temperature": 1,
-    "formatting": "code-block"
-  }
-}
+
