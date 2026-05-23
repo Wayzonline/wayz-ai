@@ -1,5 +1,5 @@
 {
-  "name": "Wayzonline.wayz-ai",
+  "name": "wayz-ai",
   "displayName": "Wayz AI",
   "description": "Integrate your live-connected AI model into VSCode",
   "version": "1.1.0",
