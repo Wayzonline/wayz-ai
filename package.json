@@ -1,5 +1,5 @@
 {
-  "name": "wayz-ai",
+  "name": "Wayzonline.wayz-ai",
   "displayName": "Wayz AI",
   "description": "Integrate your live-connected AI model into VSCode",
   "version": "1.1.0",
@@ -7,7 +7,7 @@
     "vscode": ">=1.70.0"
   },
   "categories": ["Other"],
-  "activationEvents": ["onCommand:ai-assistant.generate"],
+  "activationEvents": ["onCommand:wayz-ai.generate"],
   "main": "./out/extension.js",
   "contributes": {
     "commands": [
@@ -18,23 +18,20 @@
     ],
     "menus": {
       "editor/title": [
-        {
-          "command": "wayz-ai.generate",
-          "when": "editorFocus"
-        }
+        "wayz-ai.generate"
       ]
     }
   },
   "scripts": {
+    "build": "tsc",
     "vscode:prepublish": "npm install",
     "vscode:run": "npm install && node_modules/vscode/bin/runw --no-interactive"
   },
   "devDependencies": {
-    "@types/vscode": "^1.120.0",
+    "@types/vscode": "^1.70.0",
     "typescript": "^5.0.0"
   },
   "publisher": "Wayzonline",
   "license": "MIT",
-  "keywords": ["ai", "assistant", "vscode"],
-  "homepage": "https://github.com/Wayzonline/wayz-ai"
+  "keywords": ["ai", "assistant", "vscode", "generator"]
 }
